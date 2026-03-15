@@ -1,0 +1,12 @@
+Voice-Chat Bot Service
+A real-time voice chatbot built with Modal, FastAPI, and a React frontend. Supports GPU-based audio inference using the Moshi model with streaming audio and text responses via WebSockets.
+
+Backend: FastAPI + Moshi WebSocket inference
+
+Frontend: React/JSX served as static files
+
+Deployment: Local dev or Modal GPU instance (A10G)
+
+Caching: Moshi model cached in moshi-model-cache
+
+Quick start with modal run src/app.py for Modal deployment or standard FastAPI run for local testing.
